@@ -28,7 +28,7 @@ Scelte dell'emulatore, che altri simulatori possono fare diversamente: i valori 
 
 ## Uso
 
-Aprire `computatorium-homunculi.html` in un browser moderno. Non servono server, rete o installazioni: font, stili e script sono incorporati nel file, che può essere letto e modificato con un normale editor di testo. Può anche essere pubblicato così com'è, per esempio con GitHub Pages.
+Aprire `index.html` in un browser moderno. Non servono server, rete o installazioni: font, stili e script sono incorporati nel file, che può essere letto e modificato con un normale editor di testo. Può anche essere pubblicato così com'è, per esempio con GitHub Pages.
 
 ## Note sui contenuti
 
