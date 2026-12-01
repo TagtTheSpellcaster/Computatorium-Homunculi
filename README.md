@@ -5,6 +5,8 @@ Parte della serie **OFFICINA DEGLI ENIGMI** – Machina N° 019 – VERSIONE 1.0
 
 Pensato per studenti di scuola media e superiore: storia, funzionamento interno animato, uso pratico, esercizi e uso libero.
 
+[Puoi usarlo qui](https://tagtthespellcaster.github.io/Computatorium-Homunculi/)
+
 ## Contenuto
 
 | Scheda | Descrizione |
