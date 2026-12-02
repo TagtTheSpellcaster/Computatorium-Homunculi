@@ -39,7 +39,7 @@ Aprire `index.html` in un browser moderno. Non servono server, rete o installazi
 
 ## Note sui contenuti
 
-I testi storici sono sintesi da fonti secondarie elencate nella scheda «Storia» (Wikipedia, voci *Little man computer*, *First Draft of a Report on the EDVAC*, *PDP-8*; pagine dell'Università di Manchester). Dove le fonti non dicono abbastanza o non coincidono, il testo lo indica. Il nome «Computatorium Homunculi» e la numerazione sono della serie, non dell'LMC. Chi riutilizza i contenuti dovrebbe verificarli sulle fonti primarie.
+I testi storici sono sintesi da fonti secondarie elencate nella scheda «Storia» (Wikipedia, voci *Little man computer*, *First Draft of a Report on the EDVAC*, *PDP-8*; pagine dell'Università di Manchester). Dove le fonti non dicono abbastanza o non coincidono, il testo lo indica. Invitiamo chi riutilizza i contenuti a verificarli sulle fonti primarie.
 
 ## Licenze
 
