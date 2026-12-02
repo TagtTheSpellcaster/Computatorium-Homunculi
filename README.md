@@ -1,4 +1,5 @@
 # Computatorium Homunculi
+#### Un progetto di Officina degli Enigmi
 
 Emulatore didattico del **Little Man Computer** (LMC), il computer immaginario in cui un omino esegue le istruzioni chiuso in una stanza con cento caselle, in un unico file HTML autosufficiente.
 Parte della serie **OFFICINA DEGLI ENIGMI** – Machina N° 019 – VERSIONE 1.0.
@@ -34,14 +35,19 @@ Aprire `index.html` in un browser moderno. Non servono server, rete o installazi
 
 I testi storici sono sintesi da fonti secondarie elencate nella scheda «Storia» (Wikipedia, voci *Little man computer*, *First Draft of a Report on the EDVAC*, *PDP-8*; pagine dell'Università di Manchester). Dove le fonti non dicono abbastanza o non coincidono, il testo lo indica. Il nome «Computatorium Homunculi» e la numerazione sono della serie, non dell'LMC. Chi riutilizza i contenuti dovrebbe verificarli sulle fonti primarie.
 
-## Licenza
+## Licenze
 
-Copyright © Alessandro Valli.
+Questo programma è software libero. Il codice sorgente e i contenuti originali sono distribuiti secondo due licenze distinte:
 
-Questo programma è software libero: è distribuito secondo i termini della **GNU Affero General Public License, versione 3 o successiva** (AGPL-3.0-or-later). Chi lo modifica e lo rende disponibile agli utenti tramite una rete deve offrire loro anche i sorgenti modificati. Il testo completo è nel file `LICENSE` e su <https://www.gnu.org/licenses/agpl-3.0.html>.
+- **Software:** [GNU General Public License v3.0 (GPL-3.0)](https://www.gnu.org/licenses/gpl-3.0.html).
+- **Contenuti didattici:** [Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.it).
 
-Il programma è distribuito senza alcuna garanzia.
+Salvo diversa indicazione, tutti i testi didattici originali, le descrizioni, le note storiche e le illustrazioni sono distribuiti secondo i termini della licenza CC BY-SA 4.0.
 
-### Componenti di terzi
+I materiali di terze parti rimangono soggetti alle rispettive licenze e alle relative note sul copyright.
 
-I font **Cinzel** e **Cormorant Garamond**, incorporati nel file, sono distribuiti con licenza SIL Open Font License 1.1 (pacchetti `@fontsource/cinzel` e `@fontsource/cormorant-garamond`).
+I testi integrali delle licenze sono disponibili nei file `LICENSE` (GPL-3.0) e `LICENSE-CONTENT` (CC BY-SA 4.0), oltre che sui rispettivi siti ufficiali.
+
+Il software è distribuito senza alcuna garanzia, nei limiti previsti dalla licenza applicabile.
+
+Copyright © 2026 Alessandro Valli.
