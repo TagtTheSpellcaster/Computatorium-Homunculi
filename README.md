@@ -52,7 +52,7 @@ Salvo diversa indicazione, tutti i testi didattici originali, le descrizioni, le
 
 I materiali di terze parti rimangono soggetti alle rispettive licenze e alle relative note sul copyright.
 
-I testi integrali delle licenze sono disponibili nei file `LICENSE` (GPL-3.0) e `LICENSE-CONTENT` (CC BY-SA 4.0), oltre che sui rispettivi siti ufficiali.
+I testi integrali delle licenze sono disponibili nei file `LICENSE` (GPL-3.0) e `LICENSE-CONTENT.md` (CC BY-SA 4.0), oltre che sui rispettivi siti ufficiali.
 
 Il software è distribuito senza alcuna garanzia, nei limiti previsti dalla licenza applicabile.
 
