@@ -5,6 +5,7 @@
 [![Licenza contenuti: CC BY-SA 4.0](https://img.shields.io/badge/licenza%20contenuti-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/deed.it)
 [![Lingua: italiano](https://img.shields.io/badge/lingua-italiano-informational)](#)
 [![HTML5, CSS e JavaScript](https://img.shields.io/badge/HTML5%20%C2%B7%20CSS%20%C2%B7%20JavaScript-senza%20dipendenze-brightgreen)](#struttura)
+![Version](https://img.shields.io/badge/version-1.0-blue)
 
 Emulatore didattico del **Little Man Computer** (LMC), il computer immaginario in cui un omino esegue le istruzioni chiuso in una stanza con cento caselle, in un unico file HTML autosufficiente.
 Parte della serie **OFFICINA DEGLI ENIGMI** – Machina N° 019 – VERSIONE 1.0.
